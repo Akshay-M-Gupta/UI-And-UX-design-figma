@@ -1,5 +1,8 @@
 # UI/UX Design & System Modelling
 
+![Status](https://img.shields.io/badge/Status-Design%20Portfolio-blue) ![Figma](https://img.shields.io/badge/Tech-Figma-informational) ![UML](https://img.shields.io/badge/Tech-UML-informational) ![Wireframing](https://img.shields.io/badge/Tech-Wireframing-informational)
+
+[Repository](https://github.com/Akshay-M-Gupta/UI-And-UX-design-figma) · [Issues](https://github.com/Akshay-M-Gupta/UI-And-UX-design-figma/issues) · [Developer](https://github.com/Akshay-M-Gupta)
 A collection of interface wireframes and software-design diagrams for three application domains: e-commerce, education and healthcare. The repository brings interface planning and system architecture together before implementation.
 
 **Designed by [Akshay](https://github.com/Akshay-M-Gupta)**
@@ -55,3 +58,17 @@ The repository contains exported design assets. It does not contain a runnable a
 ## Author
 
 Akshay Gupta · [GitHub profile](https://github.com/Akshay-M-Gupta)
+
+## Design use cases
+
+- Software engineering students: compare UML, ER and DFD diagrams across application domains.
+- UI/UX designers: review wireframes alongside system requirements.
+- Developers: use the exported diagrams as design references, not as executable source.
+
+### Wireframe preview
+
+![E-commerce interface wireframe](Wireframe%28Domain%29/e-commerce.jpg)
+
+## Feedback
+
+[Report a diagram issue or suggest an improvement](https://github.com/Akshay-M-Gupta/UI-And-UX-design-figma/issues). Include the domain, artifact and specific change.
